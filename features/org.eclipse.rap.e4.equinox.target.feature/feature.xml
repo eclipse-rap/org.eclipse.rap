@@ -2,7 +2,7 @@
 <feature
       id="org.eclipse.rap.e4.equinox.target.feature"
       label="RAP Basic E4 Equinox Target"
-      version="4.9.0.qualifier"
+      version="4.10.0.qualifier"
       provider-name="Eclipse.org - RAP">
 
    <description url="http://eclipse.org/rap/">
@@ -294,7 +294,7 @@ version(s), and exceptions or additional permissions here}."
    </license>
 
    <requires>
-      <import feature="org.eclipse.rap.e4.feature" version="4.9.0" match="greaterOrEqual"/>
+      <import feature="org.eclipse.rap.e4.feature" version="4.10.0" match="greaterOrEqual"/>
    </requires>
 
    <plugin
